@@ -399,7 +399,7 @@
             
             // TikFinityのWebSocketに接続
             try {
-                websocket = new WebSocket('ws://localhost:4455/');
+                websocket = new WebSocket('ws://localhost:21213/');
                 
                 websocket.onopen = function() {
                     document.getElementById('statusDisplay').textContent = 'TikFinityに接続しました！ギフトを監視中...';
