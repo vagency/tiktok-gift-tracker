@@ -11,251 +11,57 @@
             font-family: 'Arial', sans-serif;
             background-color: #f0f0f0;
         }
-        
-        /* 設定セクション */
-        .controls-section {
-            background: #2c3e50;
-            color: white;
-            padding: 20px;
-            border-bottom: 3px solid #34495e;
-        }
-        
-        .controls {
-            max-width: 800px;
-            margin: 0 auto;
-        }
-        
-        .input-group {
-            margin-bottom: 15px;
-        }
-        
-        .input-group label {
-            display: block;
-            margin-bottom: 5px;
-            font-weight: bold;
-            font-size: 14px;
-        }
-        
-        .input-group input {
-            width: 100%;
-            padding: 10px;
-            border: none;
-            border-radius: 5px;
-            font-size: 16px;
-            box-sizing: border-box;
-        }
-        
-        .button-group {
-            display: flex;
-            gap: 10px;
-            margin-top: 15px;
-        }
-        
-        button {
-            padding: 12px 24px;
-            border: none;
-            border-radius: 5px;
-            font-size: 16px;
-            font-weight: bold;
-            cursor: pointer;
-            transition: all 0.3s;
-        }
-        
-        .set-btn {
-            background: #27ae60;
-            color: white;
-        }
-        
-        .start-btn {
-            background: #3498db;
-            color: white;
-        }
-        
-        .stop-btn {
-            background: #e74c3c;
-            color: white;
-        }
-        
-        .reset-btn {
-            background: #9b59b6;
-            color: white;
-        }
-        
-        button:hover {
-            transform: scale(1.05);
-        }
-        
-        button:disabled {
-            background: #95a5a6;
-            cursor: not-allowed;
-            transform: none;
-        }
-        
-        /* 配信用ゲージセクション（クロマキー対応） */
-        .stream-section {
-            background-color: #00ff00;
-            padding: 20px;
-            height: 150px;
-            position: relative;
-        }
-        
-        .gauge-container {
-            width: 100%;
-            max-width: 600px;
-            margin: 0 auto;
-            position: relative;
-            height: 100%;
-            display: flex;
-            align-items: center;
-        }
-        
-        .progress-container {
-            width: 100%;
-            height: 50px;
-            background: #444444;
-            border-radius: 25px;
-            overflow: hidden;
-            border: 3px solid white;
-            position: relative;
-        }
-        
-        .progress-bar {
-            height: 100%;
-            background: linear-gradient(90deg, #ff6b35, #ff8c42);
-            width: 0%;
-            transition: width 0.8s ease;
-        }
-        
-        .percentage-display {
-            position: absolute;
-            top: 50%;
-            left: 50%;
-            transform: translate(-50%, -50%);
-            font-weight: bold;
-            font-size: 20px;
-            color: white;
-            text-shadow: 2px 2px 4px rgba(0,0,0,0.8);
-            z-index: 10;
-        }
-        
-        .stats-display {
-            position: absolute;
-            bottom: 0;
-            left: 0;
-            font-size: 24px;
-            font-weight: bold;
-            color: white;
-            text-shadow: 
-                -1px -1px 0 #444444,
-                 1px -1px 0 #444444,
-                -1px  1px 0 #444444,
-                 1px  1px 0 #444444,
-                 0px -2px 0 #444444,
-                 0px  2px 0 #444444,
-                -2px  0px 0 #444444,
-                 2px  0px 0 #444444;
-        }
-        
-        /* 設定・ログエリア */
-        .info-section {
-            background: #34495e;
-            color: white;
-            padding: 20px;
-        }
-        
-        .info-container {
-            max-width: 800px;
-            margin: 0 auto;
-        }
-        
-        .status {
-            padding: 15px;
-            border-radius: 8px;
-            font-weight: bold;
-            margin-bottom: 20px;
-            text-align: center;
-        }
-        
-        .status.waiting {
-            background: #f39c12;
-            color: #2c3e50;
-        }
-        
-        .status.connected {
-            background: #27ae60;
-        }
-        
-        .status.error {
-            background: #e74c3c;
-        }
-        
-        .gift-feed {
-            max-height: 300px;
-            overflow-y: auto;
-            background: rgba(0,0,0,0.5);
-            padding: 15px;
-            border-radius: 8px;
-            border: 1px solid #5d6d7e;
-        }
-        
-        .gift-feed h3 {
-            margin-top: 0;
-            color: #ecf0f1;
-            border-bottom: 1px solid #5d6d7e;
-            padding-bottom: 10px;
-        }
-        
-        .gift-item {
-            padding: 8px 0;
-            border-bottom: 1px solid rgba(255,255,255,0.1);
-            font-size: 14px;
-            font-family: 'Courier New', monospace;
-        }
-        
-        .gift-item:last-child {
-            border-bottom: none;
-        }
-        
-        .gift-item .timestamp {
-            color: #bdc3c7;
-        }
-        
-        .gift-item .gift-name {
-            color: #f1c40f;
-            font-weight: bold;
-        }
-        
-        .gift-item .coins {
-            color: #e67e22;
-            font-weight: bold;
-        }
-        
-        .section-divider {
-            height: 5px;
-            background: linear-gradient(90deg, #e74c3c, #f39c12, #27ae60, #3498db);
-        }
+        .controls-section { background: #2c3e50; color: white; padding: 20px; border-bottom: 3px solid #34495e; }
+        .controls { max-width: 800px; margin: 0 auto; }
+        .input-group { margin-bottom: 15px; }
+        .input-group label { display: block; margin-bottom: 5px; font-weight: bold; font-size: 14px; }
+        .input-group input { width: 100%; padding: 10px; border: none; border-radius: 5px; font-size: 16px; box-sizing: border-box; }
+        .button-group { display: flex; gap: 10px; margin-top: 15px; }
+        button { padding: 12px 24px; border: none; border-radius: 5px; font-size: 16px; font-weight: bold; cursor: pointer; transition: all 0.3s; }
+        .set-btn { background: #27ae60; color: white; }
+        .start-btn { background: #3498db; color: white; }
+        .stop-btn { background: #e74c3c; color: white; }
+        .reset-btn { background: #9b59b6; color: white; }
+        button:hover { transform: scale(1.05); }
+        button:disabled { background: #95a5a6; cursor: not-allowed; transform: none; }
+        .stream-section { background-color: #00ff00; padding: 20px; height: 150px; position: relative; }
+        .gauge-container { width: 100%; max-width: 600px; margin: 0 auto; position: relative; height: 100%; display: flex; align-items: center; }
+        .progress-container { width: 100%; height: 50px; background: #444444; border-radius: 25px; overflow: hidden; border: 3px solid white; position: relative; }
+        .progress-bar { height: 100%; background: linear-gradient(90deg, #ff6b35, #ff8c42); width: 0%; transition: width 0.8s ease; }
+        .percentage-display { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); font-weight: bold; font-size: 20px; color: white; text-shadow: 2px 2px 4px rgba(0,0,0,0.8); z-index: 10; }
+        .stats-display { position: absolute; bottom: 0; left: 0; font-size: 24px; font-weight: bold; color: white; text-shadow: -1px -1px 0 #444444, 1px -1px 0 #444444, -1px 1px 0 #444444, 1px 1px 0 #444444, 0px -2px 0 #444444, 0px 2px 0 #444444, -2px 0px 0 #444444, 2px 0px 0 #444444; }
+        .info-section { background: #34495e; color: white; padding: 20px; }
+        .info-container { max-width: 800px; margin: 0 auto; }
+        .status { padding: 15px; border-radius: 8px; font-weight: bold; margin-bottom: 20px; text-align: center; }
+        .status.waiting { background: #f39c12; color: #2c3e50; }
+        .status.connected { background: #27ae60; }
+        .status.error { background: #e74c3c; }
+        .gift-feed { max-height: 300px; overflow-y: auto; background: rgba(0,0,0,0.5); padding: 15px; border-radius: 8px; border: 1px solid #5d6d7e; }
+        .gift-feed h3 { margin-top: 0; color: #ecf0f1; border-bottom: 1px solid #5d6d7e; padding-bottom: 10px; }
+        .gift-item { padding: 8px 0; border-bottom: 1px solid rgba(255,255,255,0.1); font-size: 14px; font-family: 'Courier New', monospace; }
+        .gift-item:last-child { border-bottom: none; }
+        .gift-item .timestamp { color: #bdc3c7; }
+        .gift-item .gift-name { color: #f1c40f; font-weight: bold; }
+        .gift-item .coins { color: #e67e22; font-weight: bold; }
+        .section-divider { height: 5px; background: linear-gradient(90deg, #e74c3c, #f39c12, #27ae60, #3498db); }
     </style>
 </head>
 <body>
     <div class="controls-section">
         <div class="controls">
             <h2>TikTok ギフト追跡設定</h2>
-            
             <div class="input-group">
                 <label for="currentValue">現在までの達成数:</label>
                 <input type="number" id="currentValue" placeholder="例: 1500" min="0">
             </div>
-            
             <div class="input-group">
                 <label for="targetValue">目標値:</label>
                 <input type="number" id="targetValue" placeholder="例: 20000" min="1">
             </div>
-            
             <div class="input-group">
                 <label for="usernameInput">TikTokユーザー名（表示用）:</label>
                 <input type="text" id="usernameInput" placeholder="@username">
             </div>
-            
             <div class="button-group">
                 <button class="set-btn" onclick="setInitialValues()">セット</button>
                 <button class="start-btn" id="startBtn" onclick="startTracking()" disabled>スタート</button>
@@ -264,9 +70,8 @@
             </div>
         </div>
     </div>
-    
+
     <div class="section-divider"></div>
-    
     <div class="stream-section">
         <div class="gauge-container">
             <div class="progress-container">
@@ -276,15 +81,13 @@
             <div class="stats-display" id="statsDisplay">0 / 0</div>
         </div>
     </div>
-    
     <div class="section-divider"></div>
-    
+
     <div class="info-section">
         <div class="info-container">
             <div class="status waiting" id="statusDisplay">
                 TikFinityアプリを起動してからスタートボタンを押してください
             </div>
-            
             <div class="gift-feed">
                 <h3>ギフトログ</h3>
                 <div id="giftFeedContent">
@@ -299,193 +102,115 @@
         let targetCoins = 0;
         let isTracking = false;
         let websocket = null;
-        
-        // TikTokギフトとコイン数のマッピング
-        const giftCoins = {
-            'rose': 1,
-            'tiktok': 1,
-            'rainbow puke': 10,
-            'fingers heart': 5,
-            'love bang': 25,
-            'hearts': 10,
-            'star': 10,
-            'cap': 5,
-            'crown': 10,
-            'drama queen': 5,
-            'knockout': 15,
-            'birthday cake': 20,
-            'confetti': 10,
-            'sunglasses': 5,
-            'team bracket': 99,
-            'perfume': 20,
-            'hand heart': 25,
-            'singing mic': 5,
-            'thumbs up': 5,
-            'rock on': 10,
-            'corgi': 199,
-            'fire': 5,
-            'gaming headset': 10,
-            'lion': 299,
-            'universe': 34999
-        };
-        
+
+        const giftCoins = { "rose":1,"tiktok":1,"rainbow puke":10,"fingers heart":5,"love bang":25,"hearts":10,"star":10,"cap":5,"crown":10,"drama queen":5,"knockout":15,"birthday cake":20,"confetti":10,"sunglasses":5,"team bracket":99,"perfume":20,"hand heart":25,"singing mic":5,"thumbs up":5,"rock on":10,"corgi":199,"fire":5,"gaming headset":10,"lion":299,"universe":34999 };
+
         function setInitialValues() {
             const current = parseInt(document.getElementById('currentValue').value) || 0;
             const target = parseInt(document.getElementById('targetValue').value) || 1;
-            
-            if (target <= current) {
-                alert('目標値は現在値より大きい数値を入力してください');
-                return;
-            }
-            
-            currentCoins = current;
-            targetCoins = target;
-            
-            updateDisplay();
-            
+            if (target <= current) { alert('目標値は現在値より大きい数値を入力してください'); return; }
+            currentCoins = current; targetCoins = target; updateDisplay();
             document.getElementById('startBtn').disabled = false;
             document.getElementById('statusDisplay').textContent = '設定完了！スタートボタンを押してください';
             document.getElementById('statusDisplay').className = 'status waiting';
         }
-        
+
         function updateDisplay() {
             const percentage = (currentCoins / targetCoins) * 100;
-            const displayPercentage = Math.min(percentage, 100);
-            
             document.getElementById('statsDisplay').textContent = `${currentCoins.toLocaleString()} / ${targetCoins.toLocaleString()}`;
-            
-            const progressBar = document.getElementById('progressBar');
-            progressBar.style.width = `${displayPercentage}%`;
-            
-            const percentageDisplay = document.getElementById('percentageDisplay');
-            percentageDisplay.textContent = `${percentage.toFixed(1)}%`;
+            document.getElementById('progressBar').style.width = `${Math.min(percentage,100)}%`;
+            document.getElementById('percentageDisplay').textContent = `${percentage.toFixed(1)}%`;
         }
-        
+
         function addGiftToFeed(giftName, count, coins) {
             const feed = document.getElementById('giftFeedContent');
             const timestamp = new Date().toLocaleTimeString('ja-JP');
-            
             const giftItem = document.createElement('div');
             giftItem.className = 'gift-item';
-            giftItem.innerHTML = `
-                <span class="timestamp">${timestamp}</span> - 
-                <span class="gift-name">${giftName}</span> x${count} 
-                <span class="coins">(+${coins} コイン)</span>
-            `;
-            
+            giftItem.innerHTML = `<span class="timestamp">${timestamp}</span> - <span class="gift-name">${giftName}</span> x${count} <span class="coins">(+${coins} コイン)</span>`;
             feed.insertBefore(giftItem, feed.firstChild);
-            
-            while (feed.children.length > 30) {
-                feed.removeChild(feed.lastChild);
-            }
+            while (feed.children.length > 30) feed.removeChild(feed.lastChild);
         }
-        
+
         function processGift(giftName, count = 1) {
             const coinsPerGift = giftCoins[giftName.toLowerCase()] || 1;
             const totalCoins = coinsPerGift * count;
-            
             currentCoins += totalCoins;
             updateDisplay();
             addGiftToFeed(giftName, count, totalCoins);
         }
-        
+
         function startTracking() {
             isTracking = true;
             document.getElementById('startBtn').disabled = true;
             document.getElementById('stopBtn').disabled = false;
-            
             document.getElementById('statusDisplay').textContent = 'TikFinityに接続中...';
             document.getElementById('statusDisplay').className = 'status waiting';
-            
-            // TikFinityのWebSocketに接続
+
             try {
                 websocket = new WebSocket('ws://localhost:21213/');
-                
                 websocket.onopen = function() {
                     document.getElementById('statusDisplay').textContent = 'TikFinityに接続しました！ギフトを監視中...';
                     document.getElementById('statusDisplay').className = 'status connected';
                 };
-                
                 websocket.onmessage = function(event) {
                     try {
                         const data = JSON.parse(event.data);
-                        if (data.event === 'gift' && data.data) {
-                            const giftName = data.data.name || 'unknown';
-                            const count = data.data.count || 1;
-                            processGift(giftName, count);
+                        console.log("受信データそのまま:", data);
+
+                        if (data.event === "gift") {
+                            if (Array.isArray(data.data)) {
+                                console.log("配列型ギフト:", data.data[0]);
+                            } else if (typeof data.data === "object") {
+                                console.log("オブジェクト型ギフト:", data.data);
+                            } else {
+                                console.warn("想定外の data:", data.data);
+                            }
                         }
-                    } catch (e) {
-                        console.error('WebSocketメッセージの解析エラー:', e);
-                    }
+                    } catch (e) { console.error("WebSocketメッセージの解析エラー:", e); }
                 };
-                
                 websocket.onerror = function() {
                     document.getElementById('statusDisplay').textContent = 'TikFinityへの接続に失敗しました。TikFinityアプリが起動しているか確認してください。';
                     document.getElementById('statusDisplay').className = 'status error';
                 };
-                
                 websocket.onclose = function() {
                     if (isTracking) {
                         document.getElementById('statusDisplay').textContent = 'TikFinityとの接続が切断されました';
                         document.getElementById('statusDisplay').className = 'status error';
                     }
                 };
-                
             } catch (error) {
                 document.getElementById('statusDisplay').textContent = 'WebSocket接続エラー: ' + error.message;
                 document.getElementById('statusDisplay').className = 'status error';
             }
         }
-        
+
         function stopTracking() {
             isTracking = false;
             document.getElementById('startBtn').disabled = false;
             document.getElementById('stopBtn').disabled = true;
-            
-            if (websocket) {
-                websocket.close();
-                websocket = null;
-            }
-            
+            if (websocket) { websocket.close(); websocket = null; }
             document.getElementById('statusDisplay').textContent = '追跡を停止しました';
             document.getElementById('statusDisplay').className = 'status waiting';
         }
-        
+
         function resetValues() {
-            if (isTracking) {
-                stopTracking();
-            }
-            
-            currentCoins = 0;
-            targetCoins = 0;
-            
+            if (isTracking) stopTracking();
+            currentCoins = 0; targetCoins = 0;
             document.getElementById('currentValue').value = '';
             document.getElementById('targetValue').value = '';
             document.getElementById('usernameInput').value = '';
-            
             document.getElementById('startBtn').disabled = true;
             document.getElementById('stopBtn').disabled = true;
-            
             updateDisplay();
-            
-            const feed = document.getElementById('giftFeedContent');
-            feed.innerHTML = '<div class="gift-item">TikFinityからのギフト情報がここに表示されます...</div>';
-            
+            document.getElementById('giftFeedContent').innerHTML = '<div class="gift-item">TikFinityからのギフト情報がここに表示されます...</div>';
             document.getElementById('statusDisplay').textContent = 'リセット完了！設定を入力してください';
             document.getElementById('statusDisplay').className = 'status waiting';
         }
-        
-        // 初期化
+
         updateDisplay();
-        
-        // Enterキーでの操作
-        document.getElementById('currentValue').addEventListener('keypress', function(e) {
-            if (e.key === 'Enter') setInitialValues();
-        });
-        
-        document.getElementById('targetValue').addEventListener('keypress', function(e) {
-            if (e.key === 'Enter') setInitialValues();
-        });
+        document.getElementById('currentValue').addEventListener('keypress', e => { if (e.key === 'Enter') setInitialValues(); });
+        document.getElementById('targetValue').addEventListener('keypress', e => { if (e.key === 'Enter') setInitialValues(); });
     </script>
 </body>
 </html>
